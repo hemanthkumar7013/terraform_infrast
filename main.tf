@@ -20,7 +20,7 @@ provider "aws" {
   region = "us-east-1"
 
 }
-module "pvc" {
+module "vpc" {
   source               = "./modules/vpc"
   vpc_cidr             = var.vpc_cidr
   availability_zones   = var.availability_zones
@@ -34,8 +34,8 @@ module "eks" {
 
   cluster_name    = var.cluster_name
   cluster_version = var.cluster_version
-  vpc_id          = module.pvc.vpc_id
-  subnet_ids      = module.pvc.private_subnet_ids
+  vpc_id          = module.vpc.vpc_id
+  subnet_ids      = module.vpc.private_subnet_ids
   node_group      = var.node_groups
 
 }
