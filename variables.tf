@@ -34,7 +34,7 @@ variable "private_subnet_cidrs" {
 variable "cluster_name" {
   description = "name of the eks cluster"
   type        = string
-  default     = "my_eks_cluster"
+  default     = "my-eks-cluster"
 }
 
 variable "cluster_version" {
