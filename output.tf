@@ -10,5 +10,5 @@ output "cluster_name" {
 
 output "vpc_id" {
   description = "VPC ID"
-  value       = module.pvc.vpc_id
+  value       = module.vpc.vpc_id
 }
