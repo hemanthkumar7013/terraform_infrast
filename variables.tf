@@ -32,9 +32,9 @@ variable "private_subnet_cidrs" {
 }
 
 variable "cluster_name" {
-  description = "my_eks_cluster"
+  description = "name of the eks cluster"
   type        = string
-  default     = "otel_cluster_name"
+  default     = "my_cluster_name"
 
 }
 
